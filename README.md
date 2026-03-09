@@ -37,3 +37,10 @@ python manage.py runserver
 
 ## Author
 Your Name
+## Add topic
+django
+gym-management-system
+fitness-app
+python-project
+django-project
+gym-software
